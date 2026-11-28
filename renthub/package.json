@@ -1,0 +1,12 @@
+{
+  "name": "renthub",
+  "version": "1.0.0",
+  "description": "RentHub — سوق مفتوح للتأجير: سيارات، شقق، بيوت، دراجات، معدات وأكثر",
+  "private": true,
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  }
+}

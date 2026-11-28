@@ -1,0 +1,14 @@
+{
+  "appId": "com.renthub.app",
+  "appName": "RentHub",
+  "webDir": "public",
+  "server": {
+    "url": "https://YOUR-DOMAIN.com",
+    "cleartext": false
+  },
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "always" },
+  "plugins": {
+    "SplashScreen": { "backgroundColor": "#0f766e", "launchShowDuration": 1200 }
+  }
+}
