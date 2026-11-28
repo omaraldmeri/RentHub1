@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>RentHub — سوق التأجير</title>
+  <meta name="description" content="RentHub: سوق مفتوح لتأجير كل شي — سيارات، شقق، بيوت، دراجات، معدات وأكثر.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="logo" href="#/" aria-label="RentHub"><span class="logo-mark">R</span><span class="logo-text">Rent<b>Hub</b></span></a>
+      <form class="topsearch" id="topsearch" role="search">
+        <input id="topq" type="search" autocomplete="off" data-i18n-ph="search_ph">
+        <button type="submit" aria-label="search">🔍</button>
+      </form>
+      <nav class="topnav" id="topnav"></nav>
+    </div>
+  </header>
+  <main id="app" class="wrap"></main>
+  <footer class="footer">
+    <div class="wrap foot-in">
+      <span>© RentHub</span>
+      <span class="foot-links">
+        <button id="langBtn" class="linkbtn"></button>
+        <button id="installBtn" class="linkbtn" hidden></button>
+      </span>
+    </div>
+  </footer>
+  <nav class="tabbar" id="tabbar"></nav>
+  <div id="toasts" aria-live="polite"></div>
+  <script src="/i18n.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
